@@ -1,0 +1,46 @@
+# Environment
+.env
+.env.*
+
+# Raw & processed data
+raw_data/
+data/
+*.dbn
+*.dbn.zst
+*.zip
+*.parquet
+*.csv
+
+# Models (large binaries — deploy via SCP/rsync to VPS)
+# Uncomment to track model files if desired:
+# !models/*.json
+
+# Logs & replay outputs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Backups
+*_backup_*.json
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

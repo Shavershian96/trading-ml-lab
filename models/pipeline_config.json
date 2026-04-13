@@ -1,0 +1,64 @@
+{
+  "primary_features": [
+    "log_return",
+    "hl_range",
+    "vol_20",
+    "vol_ratio",
+    "tick_imbalance",
+    "spread_norm",
+    "vwap_dev",
+    "ofi_norm",
+    "ofi_cumsum_10",
+    "vol_imb",
+    "vol_imb_lag1"
+  ],
+  "meta_features": [
+    "ofi_norm",
+    "ofi_cumsum_10",
+    "vol_imb",
+    "vol_imb_lag1",
+    "spread_norm",
+    "vol_ratio"
+  ],
+  "label_classes": [
+    -1,
+    1
+  ],
+  "meta_threshold": 0.45,
+  "volume_threshold": 25000,
+  "blocked_hours_et": [
+    4,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "mnq_multiplier": 2.0,
+  "friction_usd": 0.4,
+  "crisis_multiplier": 1.5,
+  "sl_multiplier": 2.0,
+  "good_hours_et": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+  ],
+  "model_version": "v3",
+  "primary_model_path": "models/primary_model_v3.json",
+  "meta_model_path": "models/meta_model_v3.json"
+}
